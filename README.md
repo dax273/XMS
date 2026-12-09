@@ -3,8 +3,8 @@
 > Rethinking the interface of communication.
 
 <p align="center">
-  <img src="XMS-Terminal-Preview.png"
-       alt="XMS Interface Preview"
+  <img src="XP1.png"
+       alt="XMS Preview"
        width="85%">
 </p>
 
